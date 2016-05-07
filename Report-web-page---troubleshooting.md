@@ -23,6 +23,7 @@ b) Windows users: right-click on chrome shourtcut -> Properties -> target. Add t
 
 c) Mac OS users: Execute: open /Applications/Google\ Chrome.app --args --allow-file-access-from-files
 
+
 Safari
 
 a) Open Safari
@@ -32,6 +33,7 @@ b) Go to Advanced -> Enable "Show develop menu in menu bar"
 c) Go to Develop menu
 
 d) Select: Disable local file restrictions
+
 
 Firefox
 
