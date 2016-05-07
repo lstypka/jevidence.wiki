@@ -14,7 +14,7 @@ public class AbstractTest {
     private java.util.logging.Logger LOG = java.util.logging.Logger.getLogger(AbstractTest.class.getName());
     private static JEvidenceUtilLoggerHandler jEvidenceUtilLoggerHandler = new JEvidenceUtilLoggerHandler();
 
-    // constructor, method with annotation @Before, @BeforeSuite etc
+    // constructor or method with annotation @Before, @BeforeSuite etc
     public AbstractTest() {
           LOG.getParent().addHandler(jEvidenceUtilLoggerHandler);
     }
