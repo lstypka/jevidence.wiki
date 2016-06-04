@@ -2,7 +2,7 @@ In order to start with jEvidence and jUnit, add the following dependency to your
 
 ```
 <dependency>
-    <groupId>pl.lstypka.jevidence</groupId>
+    <groupId>pl.stypka.jevidence</groupId>
     <artifactId>jevidence-junit</artifactId>
     <version>1.0</version>
 </dependency>
