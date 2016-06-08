@@ -9,7 +9,7 @@ There are two ways to solve the problem:
 
 1. Run this report from a local server
 
-2. Change security policy for local files in your browser
+2. Change the security policy for local files in your browser
 
 ```
 Chrome
