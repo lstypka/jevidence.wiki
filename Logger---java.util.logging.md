@@ -23,4 +23,4 @@ public class AbstractTest {
 ```
 
 !Important!
-Note, handler should be registered once only. Otherwise, the same test's step may be duplicated. 
+Note, handler should be registered once only. Otherwise, the same test step may be duplicated. 
