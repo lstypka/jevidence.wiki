@@ -23,4 +23,4 @@ public class AbstractTest {
 ```
 
 !Important!
-Note, the appender should be registered only once. Otherwise, the same test's step may be duplicated. 
+Note, the appender should be registered only once. Otherwise, the same test step may be duplicated. 
