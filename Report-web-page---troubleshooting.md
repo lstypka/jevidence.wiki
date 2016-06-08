@@ -1,4 +1,4 @@
-If you try launch jEvidence index.html page without web server, you may see the following info:
+If you try to launch jEvidence index.html page without web server, you may see the following info:
 ```
 Error!
  
