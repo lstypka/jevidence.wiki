@@ -9,6 +9,6 @@
 #Version 1.1
 * ***Embedded version which doesn't require server to work***
 * ***Server version which requires server to work***
-* ***'Calendar of execution' widget***
+* ***'Calendar of executions' widget***
 * ***Example projects (jevidence-example-testng, jevidence-example-junit, jevidence-example-log4j, jevidence-example-logger) on github***
 
