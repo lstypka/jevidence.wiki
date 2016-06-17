@@ -14,3 +14,5 @@ In order to change default behaviour you can change jevidence.embedded property 
 jevidence.embedded=true
 ```
 where jevidence.embedded=false means server version and jevidence.embedded=true means standalone version (without server)
+
+Embedded version doesn't use $http servis to load execution data. Instead of this, jEvidence creates special variables (for each execution) which are included in index.html file.
