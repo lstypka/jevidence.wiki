@@ -4,6 +4,7 @@ Error!
  
 Probably your browser does not allow to load tests execution. 
 ```
+(see [https://github.com/lstypka/jevidence/wiki/Embedded-vs-server-version](https://github.com/lstypka/jevidence/wiki/Embedded-vs-server-version))
 
 There are two ways to solve the problem: 
 
