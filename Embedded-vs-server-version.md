@@ -13,4 +13,4 @@ In order to change default behaviour you can change jevidence.embedded property 
 ```
 jevidence.embedded=true
 ```
-Where jevidence.embedded=false means server version and jevidence.embedded=true means standalone version (without server)
+where jevidence.embedded=false means server version and jevidence.embedded=true means standalone version (without server)
