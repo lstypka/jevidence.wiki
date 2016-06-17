@@ -9,7 +9,7 @@ Probably your browser does not allow to load tests execution.
 ```
 
 Because of these problems, jEvidence generates reports dedicated for non server version by default.
-In order to change default behaviour 
+In order to change default behaviour you can change jevidence.embedded property in your jevidence.properties file:
 ```
 jevidence.embedded=true
 ```
