@@ -7,3 +7,10 @@ Error!
 
 Probably your browser does not allow to load tests execution.
 ```
+
+Because of these problems, jEvidence generates reports dedicated for non server version by default.
+In order to change default behaviour 
+```
+jevidence.embedded=true
+```
+Where jevidence.embedded=false means server version and jevidence.embedded=true means standalone version (without server)
