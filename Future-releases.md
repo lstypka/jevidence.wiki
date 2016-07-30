@@ -4,6 +4,9 @@
 * Tooltip support
 * Configurable threshold on performance page
 
+###Version 1.3
+* Dashboard for CI servers
+
 ###Version 2.0
 * @Agile - group tests by epics, stories, tasks and bugs
 * Agile widget
