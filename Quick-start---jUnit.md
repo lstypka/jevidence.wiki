@@ -16,7 +16,7 @@ public abstract class AbstractTest {
 ```
 
 
-In case you are already using another runner, you can create a new one which will be mix of JEvidenceJUnitRunner and your runner. Example jEvidence listener registration in custom runner:
+If you already use another runner, you can create a new one which will be mix of JEvidenceJUnitRunner and your runner. Example jEvidence listener registration in custom runner:
 
 ```
 public class CustomRunner extends BlockJUnit4ClassRunner {
