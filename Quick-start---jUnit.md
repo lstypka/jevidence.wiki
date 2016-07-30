@@ -35,3 +35,9 @@ public class CustomRunner extends BlockJUnit4ClassRunner {
     }
 }
 ``` 
+
+The last step is creating jevidence.properties file with the following content:
+
+jevidence.reportPath=C:\\reports\jevidence
+jevidence.removeExecutions=true
+jevidence.maxNumberOfExecutions=50
