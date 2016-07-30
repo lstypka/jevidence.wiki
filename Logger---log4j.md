@@ -4,7 +4,7 @@ It is possible to handle every log4j event and save it as a step of a test. If y
 <dependency>
     <groupId>pl.stypka.jevidence</groupId>
     <artifactId>jevidence-log4j</artifactId>
-    <version>1.0</version>
+    <version>1.2</version>
 </dependency>
 ```
 
