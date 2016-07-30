@@ -15,3 +15,23 @@ public abstract class AbstractTest {
 }
 ```
 
+
+In case you are already using another runner, you can create a new one which will be mix of JEvidenceJUnitRunner and your runner. Example jEvidence listener registration in custom runner:
+
+```
+public class CustomRunner extends BlockJUnit4ClassRunner {
+
+    private JUnitExecutionListener jUnitExecutionListener = new JUnitExecutionListener();
+
+    public JEvidenceJUnitRunner(Class<?> clazz) throws InitializationError {
+        super(clazz);
+    }
+
+    @Override
+    public void run(RunNotifier notifier) {
+        notifier.removeListener(jUnitExecutionListener);
+        notifier.addListener(jUnitExecutionListener);
+        super.run(notifier);
+    }
+}
+``` 
