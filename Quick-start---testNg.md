@@ -4,7 +4,7 @@ In order to start with jEvidence and jUnit, add the following dependency to your
 <dependency>
     <groupId>pl.stypka.jevidence</groupId>
     <artifactId>jevidence-testng</artifactId>
-    <version>1.2</version>
+    <version>1.2.1</version>
 </dependency>
 ```
 
