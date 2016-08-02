@@ -4,7 +4,7 @@ It is possible to handle every logger event and save it as step of test. If you 
 <dependency>
     <groupId>pl.stypka.jevidence</groupId>
     <artifactId>jevidence-java-logger</artifactId>
-    <version>1.2</version>
+    <version>1.2.1</version>
 </dependency>
 ```
 
